@@ -1,0 +1,35 @@
+{
+  "name": "projeto-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "scripts": {
+    "lint": "biome lint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check && echo \"Já tá tudo bonitinho no seu código!\"",
+    "prepare": "husky"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "husky": "^9.1.7",
+    "prettier": "3.10.3"
+  }
+}
